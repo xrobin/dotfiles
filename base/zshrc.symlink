@@ -23,6 +23,8 @@ bindkey '^[[4~' end-of-line
 bindkey '^[[3~' delete-char
 bindkey '^[[3;2~' kill-word   # Shift+Delete
 bindkey '^[[3;5~' kill-word   # Ctrl+Delete
+bindkey '^[[1;3C' forward-word    # Option+Right
+bindkey '^[[1;3D' backward-word   # Option+Left
 
 # make faster by parallelizing, like base/bashrc.symlink
 if hash nproc 2>/dev/null; then
