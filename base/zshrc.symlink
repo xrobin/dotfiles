@@ -25,6 +25,10 @@ bindkey '^[[3;2~' kill-word   # Shift+Delete
 bindkey '^[[3;5~' kill-word   # Ctrl+Delete
 bindkey '^[[1;3C' forward-word    # Option+Right
 bindkey '^[[1;3D' backward-word   # Option+Left
+bindkey '^[[3;3~' kill-word       # Option+fn+Delete
+bindkey '^[[Z' reverse-menu-complete               # Shift+Tab
+bindkey '^[[5~' history-beginning-search-backward  # PageUp (fn+Up)
+bindkey '^[[6~' history-beginning-search-forward   # PageDown (fn+Down)
 
 # make faster by parallelizing, like base/bashrc.symlink
 if hash nproc 2>/dev/null; then
